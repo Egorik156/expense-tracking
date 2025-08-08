@@ -3,8 +3,10 @@
 1. Install and unpack the project to a local disk (for easy launch).
 2. Run these commands step by step in the terminal:
 
-.venv\Scripts\activate.bat 
+.venv\Scripts\activate.bat
+
 cd C:\django\metanit 
+
 python manage.py runserver
 
 
