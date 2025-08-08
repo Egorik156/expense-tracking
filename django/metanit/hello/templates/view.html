@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>View</title>
+  </head>
+  <body>
+    <h1>View</h1>
+    <a href = "/">Выйти назад</a>
+    <div>Счет: {{last.summa}}</div>
+    <div>Последние изменения: </div>
+    <ul>
+      {% for i in data %}
+      {% if  i.change > 0%}
+        <li>{{i.data}}: {{i.change}}
+        </li>
+      {% elif i.change < 0 %}
+        <li>{{i.data}}: {{i.change}}<br>
+        На что: {{i.name_bus}}
+      </li>
+      {% endif %}
+      
+       
+      
+      {% endfor %}
+    </ul>
+  </body>
+</html>

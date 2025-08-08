@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Registration</title>
+  </head>
+  <body>
+    <h1>Registration</h1>
+    <div>{{text}}</div>
+    <form method="post">
+      <a href = "/">Выйти назад</a>
+        {% csrf_token %}
+        <p>Name:<br> <input name="name" /></p>
+        <p>password:<br> <input name="password" type="password" /></p>
+        <input type="submit" value="Send" />
+  </body>
+</html>
